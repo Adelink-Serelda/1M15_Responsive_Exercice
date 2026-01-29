@@ -1,0 +1,118 @@
+html {
+  box-sizing: border-box;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+
+.container {
+  max-width: 800px;
+  width: auto;
+  margin: auto;
+}
+
+.img-bg-cover {
+  background-image: url("../images/haciendas_gd.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  padding-top: 56.25%;
+  border: 4px solid #009999;
+  background-color: rgba(0, 153, 153, 0.2);
+}
+
+.img-bg-contain {
+  background-image: url("../images/haciendas_gd.jpg");
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  padding-top: 56.25%;
+  border: 4px solid #009999;
+  background-color: rgba(0, 153, 153, 0.2);
+}
+
+.img-bg-size {
+  background-image: url("../images/haciendas_gd.jpg");
+  background-size: 387px 174px;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  padding-top: 56.25%;
+  border: 4px solid #009999;
+  background-color: rgba(0, 153, 153, 0.2);
+}
+
+.img-fit-cover img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  border: 4px solid #009999;
+  background-color: rgba(0, 153, 153, 0.2);
+  display: flex;
+}
+
+.img-fit-contain img {
+  object-fit: contain;
+  width: 100%;
+  height: 100%;
+  border: 4px solid #009999;
+  background-color: rgba(0, 153, 153, 0.2);
+  display: flex;
+}
+
+.img-srcset-size img {
+  width: 100%;
+  border: 4px solid #009999;
+  background-color: rgba(0, 153, 153, 0.2);
+}
+
+.pic img {
+  width: 100%;
+  border: 4px solid #009999;
+  background-color: rgba(0, 153, 153, 0.2);
+}
+
+.video-cover video {
+  object-fit: cover;
+  border: 4px solid #009999;
+  background-color: rgba(0, 153, 153, 0.2);
+}
+
+.video-contain video {
+  object-fit: contain;
+  border: 4px solid #009999;
+  background-color: rgba(0, 153, 153, 0.2);
+}
+
+.formulaire-exemple .form-input input {
+  display: inline-block;
+  width: 50%;
+  padding-right: 15px;
+  margin-bottom: 15px;
+}
+
+.formulaire-exemple .form-input input {
+  width: 370px;
+  border: 1px solid #666666;
+  padding: 8px;
+}
+
+.formulaire-exemple .form-input input {
+  width: 100%;
+}
+
+@media screen and (max-width: 576px) {
+  .formulaire-exemple .form-input {
+    width: 100%;
+    padding: 0;
+  }
+}
+
+.tableau-exemple {
+  overflow-x: auto;
+}

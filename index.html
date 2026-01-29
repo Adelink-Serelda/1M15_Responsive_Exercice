@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Exercice m14 - Responsive WD</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Texte</h1>
+      <p class="texte">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce in
+        blandit leo, vitae posuere turpis. Etiam scelerisque scelerisque
+        posuere. Vestibulum cursus libero dolor, eu facilisis urna tristique
+        non. Praesent suscipit massa a vulputate pharetra. Duis tincidunt
+        eleifend augue sit amet tincidunt. Suspendisse aliquam tellus nec erat
+        sollicitudin scelerisque. Maecenas sed nibh dui.
+      </p>
+      <h1>Image Background</h1>
+      <h2>Cover</h2>
+      <div class="img-bg-cover"></div>
+      <h2>Contain</h2>
+      <div class="img-bg-contain"></div>
+      <h2>Size</h2>
+      <div class="img-bg-size"></div>
+      <h1>Image Object fit</h1>
+      <h2>Cover</h2>
+      <div class="img-fit-cover">
+        <img src="assets/images/haciendas_gd.jpg" alt="Hacienda" />
+      </div>
+      <h2>Contain</h2>
+      <div class="img-fit-contain">
+        <img src="assets/images/haciendas_gd.jpg" alt="Hacienda" />
+      </div>
+      <h1>Image Srcset</h1>
+      <div class="img-srcset-size">
+        <img
+          srcset="
+            assets/images/haciendas_pt.jpg 480w,
+            assets/images/haciendas_gd.jpg 800w
+          "
+          sizes="(max-width:600px)480px,
+        800px"
+          src="assets/images/haciendas_gd.jpg"
+          alt="Hacienda"
+        />
+      </div>
+      <h1>Image Picture</h1>
+      <div class="pic">
+        <picture>
+          <source
+            media="(max-width:799px)"
+            srcset="assets/images/haciendas_pt.jpg"
+          />
+          <source
+            media="(min-width:800px)"
+            srcset="assets/images/haciendas_gd.jpg"
+          />
+          <img src="assets/images/haciendas_gd.jpg" />
+        </picture>
+      </div>
+      <h1>Video native Object fit</h1>
+      <h2>Cover</h2>
+      <div class="video-cover">
+        <video
+          src="assets/videos/tortue.mp4"
+          width="100%"
+          height="100%"
+          autoplay
+          muted
+          loop
+        ></video>
+      </div>
+      <h2>Contain</h2>
+      <div class="video-contain">
+        <video
+          src="assets/videos/tortue.mp4"
+          width="100%"
+          height="100%"
+          autoplay
+          muted
+          loop
+        ></video>
+      </div>
+      <h2>Size</h2>
+      <div class="video-size"></div>
+      <h1>Embed video ratio</h1>
+      <div class="embed-video">
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/watch?v=-CTM7FcY1LE"
+          frameborder="0"
+          allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+        ></iframe>
+      </div>
+      <h1>Formulaire</h1>
+      <div class="formulaire-exemple">
+        <div class="form-row">
+          <div class="form-input">
+            <input type="text" placeholder="Nom" />
+          </div>
+          <div class="form-input">
+            <input type="text" placeholder="Prénom" />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-input">
+            <input type="text" placeholder="Email" />
+          </div>
+          <div class="form-input">
+            <input type="text" placeholder="Téléphone" />
+          </div>
+        </div>
+      </div>
+      <h1>Tableau</h1>
+      <div class="tableau-exemple">
+        <table>
+          <tr>
+            <th>First Name</th>
+            <th>Last Name</th>
+            <th>Points</th>
+            <th>Points</th>
+            <th>Points</th>
+            <th>Points</th>
+            <th>Points</th>
+            <th>Points</th>
+            <th>Points</th>
+            <th>Points</th>
+            <th>Points</th>
+            <th>Points</th>
+            <th>Points</th>
+            <th>Points</th>
+          </tr>
+          <tr>
+            <td>Jill</td>
+            <td>Smith</td>
+            <td>50</td>
+            <td>50</td>
+            <td>50</td>
+            <td>50</td>
+            <td>50</td>
+            <td>50</td>
+            <td>50</td>
+            <td>50</td>
+            <td>50</td>
+            <td>50</td>
+            <td>50</td>
+            <td>50</td>
+          </tr>
+          <tr>
+            <td>Eve</td>
+            <td>Jackson</td>
+            <td>94</td>
+            <td>94</td>
+            <td>94</td>
+            <td>94</td>
+            <td>94</td>
+            <td>94</td>
+            <td>94</td>
+            <td>94</td>
+            <td>94</td>
+            <td>94</td>
+            <td>94</td>
+            <td>94</td>
+          </tr>
+          <tr>
+            <td>Adam</td>
+            <td>Johnson</td>
+            <td>67</td>
+            <td>67</td>
+            <td>67</td>
+            <td>67</td>
+            <td>67</td>
+            <td>67</td>
+            <td>67</td>
+            <td>67</td>
+            <td>67</td>
+            <td>67</td>
+            <td>67</td>
+            <td>67</td>
+          </tr>
+        </table>
+      </div>
+    </div>
+  </body>
+</html>
